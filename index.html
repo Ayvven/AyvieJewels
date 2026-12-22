@@ -1,1 +1,93 @@
-<p>hi!!!!!</p>
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayvie Jewels</title>
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#eee6ff;--plum:#7b2ff7;--lilac:#c49bff;--y:0px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.6 Figtree,sans-serif;overflow-x:hidden}
+h2,h3,.logo{font-family:Gloock,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--lilac);outline-offset:3px}
+header,section,footer{padding:1.25rem max(1.25rem,calc(50% - 520px));position:relative}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.logo{font-size:1.5rem;text-decoration:none;color:var(--lilac)}
+nav a{margin-right:1rem}
+section{padding-block:3.5rem}
+h2{font-size:2rem;margin-bottom:1.5rem}
+h3{margin-top:.75rem;font-size:1.25rem}
+.hero{text-align:center}
+section.hero:not([id]){padding-block:8rem;font-size:1.4rem;background:linear-gradient(115deg,transparent 30%,#c49bff55 30.2%,transparent 30.6%),linear-gradient(62deg,transparent 58%,#c49bff44 58.2%,transparent 58.5%),linear-gradient(155deg,transparent 67%,#7b2ff766 67.2%,#7b2ff718 80%,transparent 80.2%)}
+
+body::before,body::after{content:"";position:fixed;top:-10vh;height:220vh;width:22vw;pointer-events:none;z-index:2;opacity:.55;background:linear-gradient(160deg,#e9d5ff,#7b2ff7 45%,#1b0638) 0 0/100% 110vh;clip-path:polygon(0 0,45% 0,12% 7%,70% 11%,8% 16%,30% 24%,0 28%,62% 35%,10% 37%,38% 46%,0 50%,45% 50%,12% 57%,70% 61%,8% 66%,30% 74%,0 78%,62% 85%,10% 87%,38% 96%,0 100%)}
+body::before{left:-8vw;transform:translateY(calc(var(--y) * -.3))}
+body::after{right:-8vw;transform:translateY(calc(var(--y) * -.12)) scaleX(-1)}
+.btn{display:inline-block;margin-top:1.5rem;padding:.8rem 1.8rem;background:var(--plum);color:#fff;text-decoration:none;font-weight:600;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.photo{aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;clip-path:polygon(18% 0,82% 6%,100% 30%,93% 88%,64% 100%,9% 93%,0 58%,7% 17%);background:linear-gradient(130deg,#3b1470 0 34%,#c49bff 34.4%,#1a0633 35% 62%,#5b21b6 62.3% 78%,#0d0318 78.3%)}
+.photo img{width:100%;height:100%;object-fit:cover}
+article{transition:filter .25s,transform .25s}
+article:hover{filter:drop-shadow(0 0 8px var(--plum));transform:translateY(-6px)}
+.about{background:#150726;clip-path:polygon(0 7%,28% 0,52% 5%,100% 0,100% 93%,71% 100%,40% 94%,0 100%)}
+.about p{max-width:60ch}
+footer{text-align:center;font-size:.9rem}
+
+
+html{background:#05010a}
+body{background:none}
+body::after{display:none}
+body::before{left:0;top:0;width:100%;height:150vh;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201600%201200%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%3Cpolygon%20points%3D%22322%2C0%20543%2C0%20437%2C438%20424%2C441%20336%2C374%22%20fill%3D%22%2314072c%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22543%2C0%20914%2C0%20604%2C479%20437%2C438%22%20fill%3D%22%2307020f%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%220%2C882%200%2C213%20336%2C374%20424%2C441%20159%2C822%22%20fill%3D%22%2307020f%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%221600%2C538%201600%2C1200%201410%2C1200%201379%2C602%201451%2C577%22%20fill%3D%22%2307020f%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22988%2C0%201102%2C0%201451%2C577%201379%2C602%201270%2C618%201083%2C530%22%20fill%3D%22%230d0420%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22914%2C0%20988%2C0%201083%2C530%20752%2C607%20604%2C479%22%20fill%3D%22%230d0420%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%220%2C0%20322%2C0%20336%2C374%200%2C213%22%20fill%3D%22%2307020f%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22771%2C1200%200%2C1200%200%2C882%20159%2C822%20702%2C1052%20770%2C1192%22%20fill%3D%22%2314072c%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%221410%2C1200%201324%2C1200%201181%2C814%201270%2C618%201379%2C602%22%20fill%3D%22%230d0420%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%221102%2C0%201175%2C0%201600%2C422%201600%2C538%201451%2C577%22%20fill%3D%22%2307020f%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22159%2C822%20424%2C441%20437%2C438%20604%2C479%20752%2C607%20702%2C1052%22%20fill%3D%22%230d0420%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%221324%2C1200%20771%2C1200%20770%2C1192%201181%2C814%22%20fill%3D%22%2314072c%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%221175%2C0%201600%2C0%201600%2C422%22%20fill%3D%22%2314072c%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3Cpolygon%20points%3D%22770%2C1192%20702%2C1052%20752%2C607%201083%2C530%201270%2C618%201181%2C814%22%20fill%3D%22%230d0420%22%20stroke%3D%22%23a78bfa%22%20stroke-width%3D%222%22%20stroke-opacity%3D%22.35%22/%3E%3C/svg%3E") center/cover;clip-path:none;opacity:1;z-index:-1;transform:translateY(max(-50vh,calc(var(--y) * -.2)))}
+section.hero:not([id]){background:none}
+.about{background:#14072ccc}
+.photo{background:linear-gradient(135deg,#2e1065,#14052b)}
+article:hover{filter:none}
+@media(prefers-reduced-motion:reduce){body::before{transform:none}}
+h1{font:400 clamp(2.75rem,10vw,5rem)/1.1 Gloock,serif}
+section.hero:not([id]) p{font-size:1.1rem}
+</style>
+</head>
+<body>
+<header>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#order">Order</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Ayvie Jewels</h1>
+  <p>Rings and necklaces</p>
+  <a class="btn" href="#shop">See the collection</a>
+</section>
+
+<section id="shop">
+  <h2>The collection</h2>
+  <div class="grid">
+    
+    <article><div class="photo">placeholder</div><h3>925 Sterling Silver Twist Ring</h3><p>$35+ AUD</p></article>
+    <article><div class="photo">placeholder</div><h3>925 Sterling Silver Custom Wirework Necklace</h3><p>$50+ AUD</p></article>
+    <article><div class="photo">placeholder</div><h3>Coming Soon!</h3><p>$??? AUD</p></article>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Avery</h2>
+  <p>I'm an ameture jeweller in melbourne.</p>
+  <p>I handmake all my pieces.</p>
+  <p>Everything can be modified to your liking.</p>
+  </section>
+
+<section id="order" class="hero">
+  <h2>Order Somthing!</h2>
+  <p>Email vk3tos@optusnet.com.au to place your order.</p>
+  <a class="btn" href="mailto:vk3tos@optusnet.com.au?subject=Jewellery%20order">Email your order</a>
+</section>
+
+<footer>© 2026 Ayvie Jewels</footer>
+<script>
+addEventListener('scroll',()=>document.documentElement.style.setProperty('--y',scrollY+'px'),{passive:true});
+</script>
+</body>
+</html>
